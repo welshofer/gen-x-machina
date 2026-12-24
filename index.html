@@ -50,12 +50,12 @@ header{position:relative;overflow:hidden;isolation:isolate}
 .icon{width:84px;height:84px;border-radius:23%;display:block;margin-bottom:22px}
 .app p{font-size:clamp(18px,1.55vw,21px);max-width:36ch;margin-top:16px}
 .app .cost{font-weight:600;font-size:17px;margin-top:14px}
-.app a{display:inline-flex;align-items:center;min-height:50px;margin-top:26px;padding:10px 24px;border-radius:25px;font-weight:650;text-decoration:none;background:var(--btn);color:var(--btnink)}
-.app a:hover{text-decoration:underline;text-underline-offset:4px}
+.app a{display:block;width:fit-content;margin-top:26px;border-radius:9px}
+.app a img{display:block;width:auto;height:54px}
 a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
-.duo{background:#0c2f66;color:#fbf3df;--btn:#f0c667;--btnink:#0a2148}
-.tes{background:#e3a552;color:#1f1206;--btn:#1f1206;--btnink:#fff3de}
-.bok{background:#1d2026;color:#f3efe8;--btn:#ff8a1f;--btnink:#1a0d02}
+.duo{background:#0c2f66;color:#fbf3df}
+.tes{background:#e3a552;color:#1f1206}
+.bok{background:#1d2026;color:#f3efe8}
 .tip{background:var(--mug) left center/cover}
 .tip .wrap{height:max(240px,29vw);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;width:auto;margin:0 5vw 0 31vw}
 .tip p{font-size:clamp(20px,1.9vw,26px);line-height:1.3}
@@ -63,6 +63,7 @@ a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
 .tip a:hover{text-decoration:underline;text-underline-offset:4px}
 footer{background:#24100a;color:#ffe9d2;padding-block:30px;font:clamp(26px,2.6vw,34px)/1.1 "VT323",ui-monospace,monospace}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px}
+footer small{flex-basis:100%;margin-top:10px;font:14px/1.45 "Instrument Sans",system-ui,sans-serif;opacity:.8}
 @media(max-width:820px){
 header{background:var(--wall)}
 .say{height:auto;padding:40px 0 calc(102.6vw - 6px)}.say h1{max-width:none}.say p{max-width:29ch}.say p{margin-top:16px}
@@ -91,27 +92,28 @@ header{background:var(--wall)}
 <h2>Duodecimo</h2>
 <p>Read 1,009 classic books on your iPhone or iPad, all of them offline. Highlight a passage, keep notes, or have the book read to you.</p>
 <p class="cost">Free, with no ads and no account</p>
-<a href="https://apps.apple.com/us/app/duodecimo/id6824674185">Get Duodecimo on the App Store</a>
+<a href="https://apps.apple.com/us/app/duodecimo/id6824674185"><img src="img/app-store-badge.svg" alt="Download Duodecimo on the App Store" width="162" height="54"></a>
 </div><img class="shot" src="img/duodecimo-screen.jpg" loading="lazy" alt="Duodecimo’s library on an iPhone, showing painted book covers" width="560" height="1220"></div></section>
 <section class="app tes"><div class="wrap"><div>
 <img class="icon" src="img/tesuji-icon.jpg" loading="lazy" alt="" width="84" height="84">
 <h2>Tesuji</h2>
 <p>Learn the board game Go from the first stone, then play it against your iPhone or iPad. Ask for a hint whenever you’re stuck.</p>
 <p class="cost">$2.99, with no account</p>
-<a href="https://apps.apple.com/us/app/tesuji-go-companion/id6828639137">Get Tesuji on the App Store</a>
+<a href="https://apps.apple.com/us/app/tesuji-go-companion/id6828639137"><img src="img/app-store-badge.svg" alt="Download Tesuji on the App Store" width="162" height="54"></a>
 </div><img class="shot" src="img/tesuji-screen.jpg" loading="lazy" alt="A game of Go in progress in Tesuji on an iPhone" width="560" height="1220"></div></section>
 <section class="app bok"><div class="wrap"><div>
 <img class="icon" src="img/bokeh-icon.jpg" loading="lazy" alt="" width="84" height="84">
 <h2>Okay Bokeh</h2>
 <p>See how much of a photo will be in focus before you take it. Pick your camera and lens, move the focus, and watch the sharp zone change.</p>
 <p class="cost">Free, with no ads and no account</p>
-<a href="https://apps.apple.com/us/app/okay-bokeh/id6791876048">Get Okay Bokeh on the App Store</a>
+<a href="https://apps.apple.com/us/app/okay-bokeh/id6791876048"><img src="img/app-store-badge.svg" alt="Download Okay Bokeh on the App Store" width="162" height="54"></a>
 </div><img class="shot" src="img/bokeh-screen.jpg" loading="lazy" alt="Okay Bokeh on an iPhone, showing the near and far limits of focus" width="560" height="1220"></div></section>
 <section class="tip"><div class="wrap">
 <p>Like one of the apps?</p><a href="https://buymeacoffee.com/9uqry2oimo">Buy me a coffee</a>
 </div></section>
 </main>
-<footer><div class="wrap"><span>END <span class="cur">█</span></span><span>gen-x-machina.com</span></div></footer>
+<footer><div class="wrap"><span>END <span class="cur">█</span></span><span>gen-x-machina.com</span>
+<small>Apple, the Apple logo, App Store, iPad and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries.</small></div></footer>
 <script>
 // The program prints its lines once when the page opens. Without script, or with reduced motion, they are simply there.
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches)for(const g of document.querySelectorAll('.out')){
